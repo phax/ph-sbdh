@@ -29,7 +29,9 @@ Add the following to your pom.xml to use this artifact, replacing x.y.z with the
 # News and noteworthy
 
 v6.1.1 - work in progress
+* Requires at least ph-commons 12.9.2
 * Removed OSGI bundling
+* Added the new class `CSbdhVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-sbdh-version.properties`
 
 v6.1.0 - 2025-11-16
 * Updated to ph-commons 12.1.0
